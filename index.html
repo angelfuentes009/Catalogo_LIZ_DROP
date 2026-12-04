@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIZ DROP | Catálogo de tenis</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    
+    <section class="login" id="pantallaLogin">
+        <div class="caja-login">
+            <div class="logo">LIZ DROP<span>.</span></div>
+            <p class="subtitulo-login">BIENVENIDO A NUESTRA TIENDA</p>
+            <h1>Iniciar sesión</h1>
+            <div>
+                <label for="usuario">Usuario</label>
+                <input type="text" id="usuario" placeholder="Escribe tu usuario" required>
+                <label for="contrasena">Contraseña</label>
+                <input type="password" id="contrasena" placeholder="Escribe tu contraseña" required>
+                <button class="boton-login" type="button" onclick="iniciarSesion()">ENTRAR</button>
+                <p id="mensajeLogin" class="mensaje-login"></p>
+            </div>
+            <p class="ayuda-login">Acceso de demostración: cliente / 1234</p>
+        </div>
+    </section>
+
+    <div id="contenidoTienda" style="display:none;">
+        <header class="encabezado">
+            <div class="logo">LIZ DROP<span>.</span></div>
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#catalogo">Catálogo</a>
+                <a href="#marcas">Marcas</a>
+            </nav>
+            <div class="texto-header">DARK CODE</div>
+        </header>
+
+        <section class="portada" id="inicio">
+            <div class="contenido-portada">
+                <p class="subtitulo">DESCUBRE TU ESTILO</p>
+                <h1>EL ESTILO<br>ESTÁ EN TUS PIES.</h1>
+                <p>Explora nuestra colección de tenis deportivos y urbanos.</p>
+                <a href="#catalogo" class="boton">EXPLORAR CATÁLOGO</a>
+            </div>
+        </section>
+
+        <section class="marcas" id="marcas">
+            <p>ENCUENTRA TUS MARCAS FAVORITAS</p>
+            <div class="lista-marcas">
+                <span>NIKE</span><span>ADIDAS</span><span>JORDAN</span>
+                <span>PUMA</span><span>VANS</span><span>CONVERSE</span>
+            </div>
+        </section>
+
+        <main class="catalogo" id="catalogo">
+            <div class="titulo-catalogo">
+                <div>
+                    <p class="subtitulo">NUESTRA COLECCIÓN</p>
+                    <h2>Explora los modelos</h2>
+                </div>
+                <p class="total" id="totalProductos">20 modelos disponibles</p>
+            </div>
+
+            <div class="controles">
+                <input type="text" id="buscador" placeholder="Buscar tenis o marca..." onkeyup="filtrarProductos()">
+                <select id="filtroMarca" onchange="filtrarProductos()">
+                    <option value="">Todas las marcas</option>
+                    <option value="Nike">Nike</option><option value="Adidas">Adidas</option>
+                    <option value="Jordan">Jordan</option><option value="Puma">Puma</option>
+                    <option value="Vans">Vans</option><option value="Converse">Converse</option>
+                    <option value="New Balance">New Balance</option>
+                </select>
+                <select id="filtroCategoria" onchange="filtrarProductos()">
+                    <option value="">Todas las categorías</option>
+                    <option value="Casual">Casual</option><option value="Urbano">Urbano</option>
+                    <option value="Deportivo">Deportivo</option><option value="Running">Running</option>
+                </select>
+            </div>
+
+            <section class="productos" id="listaProductos"></section>
+            <p id="mensajeVacio" class="mensaje-vacio" style="display:none;">No se encontraron productos.</p>
+        </main>
+
+        <div class="fondo-modal" id="modal">
+            <div class="contenido-modal">
+                <button class="cerrar-modal" onclick="cerrarDetalles()">&times;</button>
+                <div id="detallesProducto"></div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="logo">LIZ DROP<span>.</span></div>
+            <p>Explora. Encuentra. Define tu estilo.</p>
+            <p class="copyright">Catálogo académico de tenis | 2026</p>
+        </footer>
+    </div>
+
+
+    <div class="alerta-fondo" id="alertaLocal">
+        <div class="alerta-caja">
+            <div class="alerta-icono" id="alertaIcono">✓</div>
+            <h2 id="alertaTitulo">Aviso</h2>
+            <div id="alertaMensaje" class="alerta-mensaje"></div>
+            <button type="button" class="alerta-boton" onclick="cerrarAlerta()">ACEPTAR</button>
+        </div>
+    </div>
+
+    <script src="js/productos.js"></script>
+    <script src="js/funciones.js"></script>
+</body>
+</html>

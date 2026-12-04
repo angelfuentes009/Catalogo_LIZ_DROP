@@ -1,0 +1,29 @@
+LIZ DROP - CATALOGO ESCOLAR (VERSION SIN INTERNET)
+
+COMO ABRIR
+1. Descomprime todo el archivo ZIP.
+2. Abre la carpeta "Proyecto Catalogo de Tenis".
+3. Abre index.html con Chrome, Firefox o Edge.
+4. Ingresa con: cliente / 1234
+
+FUNCIONES
+- Inicio de sesion de demostracion.
+- Busqueda por nombre o marca.
+- Filtros por marca y categoria.
+- Ventana de detalles.
+- Ticket de compra simulado.
+- Ventanas emergentes y estilos guardados localmente.
+
+SIN INTERNET
+El catalogo, las imagenes, el inicio de sesion, los avisos y el ticket funcionan sin conexion. Se usa Arial como tipografia local para no depender de Google Fonts.
+
+NOTA SOBRE SWEETALERT2
+Para que todo funcione sin internet, esta version utiliza una ventana emergente propia, con diseño sencillo inspirado en SweetAlert. No es la biblioteca oficial SweetAlert2. Para utilizar la biblioteca oficial sin internet, se necesita descargar su archivo JavaScript oficial y guardarlo dentro de la carpeta del proyecto.
+
+IMPORTANTE
+El inicio de sesion es una demostracion hecha en JavaScript y no protege cuentas reales. El ticket es una simulacion escolar; no procesa pagos.
+
+COLORES
+Negro: elegancia y estilo premium.
+Verde lima: energia y destaca botones.
+Blanco: limpieza visual y lectura.
